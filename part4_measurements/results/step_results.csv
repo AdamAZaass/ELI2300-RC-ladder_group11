@@ -1,0 +1,9 @@
+file,circuit,node,edge,rise_ms,t63_ms,settle_ms,model_rise_ms,model_t63_ms,model_settle_ms,model_settle_fastest_ms,model_settle_slowest_ms,ltspice_1A_rise_ms,ltspice_1A_t63_ms,ltspice_1A_settle_ms,ltspice_1B_rise_ms,ltspice_1B_t63_ms,ltspice_1B_settle_ms,tau_fit_us
+B1_step_rise,single,output,rising,0.23855,0.10821,0.42295,0.2362,0.1075,0.4206,0.394,0.4478,0.2197,0.1,0.3912,0.2341,0.1065,0.4172,108.12
+L1_step_out,ladder,output,rising,0.61044,0.3142,1.1122,0.6032,0.3116,1.0969,1.0303,1.1651,0.5858,0.303,1.0655,0.5995,0.3097,1.0921,nan
+L1_step_mid,ladder,middle,rising,0.53512,0.19344,0.98536,0.5296,0.1917,0.9756,0.9154,1.0374,nan,0.1789,nan,nan,nan,nan,nan
+L1_step_out_repeat,ladder,output,falling,0.60952,0.31184,1.0913,0.6032,0.3116,1.0969,1.0303,1.1651,0.5858,0.303,1.0655,0.5995,0.3097,1.0921,nan
+R10_step_out,R10,output,falling,0.39132,0.23868,0.69204,0.3844,0.2366,0.6812,0.6408,0.7225,0.3608,0.2222,0.639,nan,nan,nan,nan
+R10_step_mid,R10,middle,falling,0.27024,0.11308,0.51496,0.2676,0.1135,0.5026,0.4712,0.5348,nan,0.1052,nan,nan,nan,nan,nan
+R100_step_out,R100,output,rising,0.35272,0.22296,0.62764,0.3413,0.217,0.5948,0.5596,0.6308,0.3383,0.2153,0.5891,nan,nan,nan,nan
+R100_step_mid,R100,middle,rising,0.23812,0.10828,0.43224,0.2389,0.1081,0.4278,0.4008,0.4555,nan,0.1005,nan,nan,nan,nan,nan

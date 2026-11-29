@@ -1,0 +1,11 @@
+name,type,nominal,measured,unit
+R1,resistor,1k,991,ohm
+R2,resistor,1k,993,ohm
+R3,resistor,1k,1000,ohm
+R4,resistor,10k,9910,ohm
+R5,resistor,100k,99500,ohm
+C1,capacitor,100n,102.3e-9,F
+C2,capacitor,100n,98.39e-9,F
+C3,capacitor,100n,98.08e-9,F
+C4,capacitor,10n (WIMA 0.01 63V),10.58e-9,F
+C5,capacitor,1n,0.943e-9,F

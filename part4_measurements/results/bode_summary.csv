@@ -1,0 +1,5 @@
+circuit,f3dB_measured_Hz,f3dB_model_Hz,f3dB_model_lowest_Hz,f3dB_model_highest_Hz,f3dB_ltspice_Hz,gain_10k_measured_dB,gain_10k_ltspice_dB,phase_10k_measured_deg,phase_10k_ltspice_deg
+single,1587.7,1570,1487.7,1660.8,1591.6,-16.028,-16.07,-79.673,-80.96
+ladder,603.93,603.79,572.12,638.69,595.6,-32.909,-32.64,-152.2,-153.9
+R10,915.92,926.61,877.6,979.71,956.1,-32.368,-32.19,-159.74,-161.07
+R100,1012.7,1041.1,986.51,1100.8,1017.1,-32.734,-32.15,-158.16,-161.83
